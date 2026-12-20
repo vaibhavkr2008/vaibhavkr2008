@@ -4,7 +4,7 @@ import urllib.request
 import re
 from datetime import datetime, date, timedelta
 
-def fetch_real_contributions(username="brovk2008", year=None):
+def fetch_real_contributions(username="vaibhavkr2008", year=None):
     if year is None:
         year = datetime.now().year
 
@@ -129,7 +129,7 @@ def generate_butterfly_grid():
     now = datetime.now()
     current_year = now.year
 
-    total_contribs, date_to_data = fetch_real_contributions(username="brovk2008", year=current_year)
+    total_contribs, date_to_data = fetch_real_contributions(username="vaibhavkr2008", year=current_year)
     total_contribs_str = f"{total_contribs:,}"
 
     if not date_to_data:
@@ -293,7 +293,7 @@ def generate_butterfly_grid():
     # Header with Dynamically Real Contribution Count
     svg.append('  <g transform="translate(55, 27)">')
     svg.append(f'    <text y="0" class="mono grid-title" filter="url(#softGlow)">✦ {current_year} CELESTIAL CONTRIBUTION ARCHIVES · {total_contribs_str.upper()} CONTRIBUTIONS ✦</text>')
-    svg.append(f'    <text y="14" class="mono grid-sub">{active_count} active starlight days in {current_year} · Live calendar synchronization every 6 hours</text>')
+    svg.append(f'    <text y="14" class="mono grid-sub">{active_count} active starlight days in {current_year} · Live calendar synchronization every 10 hours</text>')
     svg.append('  </g>')
 
     # Month Labels with centered positions over each month's columns

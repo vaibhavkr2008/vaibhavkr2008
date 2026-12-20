@@ -1,6 +1,6 @@
 <div align="center">
-  <a href="https://github.com/brovk2008">
-    <img src="https://raw.githubusercontent.com/brovk2008/brovk2008/main/assets/shorekeeper-banner.png" width="100%" alt="Shorekeeper Banner · Vaibhav Kumar"/>
+  <a href="https://github.com/vaibhavkr2008">
+    <img src="https://raw.githubusercontent.com/vaibhavkr2008/vaibhavkr2008/main/assets/shorekeeper-banner.png" width="100%" alt="Shorekeeper Banner · Vaibhav Kumar"/>
   </a>
 </div>
 
@@ -17,8 +17,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/brovk2008">
-    <img src="https://img.shields.io/badge/GitHub-brovk2008-0b132b?style=for-the-badge&logo=github&logoColor=38bdf8&labelColor=060913" alt="GitHub"/>
+  <a href="https://github.com/vaibhavkr2008">
+    <img src="https://img.shields.io/badge/GitHub-vaibhavkr2008-0b132b?style=for-the-badge&logo=github&logoColor=38bdf8&labelColor=060913" alt="GitHub"/>
   </a>
   &nbsp;
   <a href="https://www.linkedin.com/in/vaibhav-kumar-347506251/">
@@ -29,13 +29,13 @@
     <img src="https://img.shields.io/badge/X-@vaibhav6312-0b132b?style=for-the-badge&logo=x&logoColor=c084fc&labelColor=060913" alt="X"/>
   </a>
   &nbsp;
-  <a href="https://pypi.org/user/brovk2008/">
-    <img src="https://img.shields.io/badge/PyPI-brovk2008-0b132b?style=for-the-badge&logo=pypi&logoColor=38bdf8&labelColor=060913" alt="PyPI"/>
+  <a href="https://pypi.org/user/vaibhavkr2008/">
+    <img src="https://img.shields.io/badge/PyPI-vaibhavkr2008-0b132b?style=for-the-badge&logo=pypi&logoColor=38bdf8&labelColor=060913" alt="PyPI"/>
   </a>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=brovk2008&style=flat-square&color=38bdf8&label=CELESTIAL+VISITORS" alt="Profile Views"/>
+  <img src="https://komarev.com/ghpvc/?username=vaibhavkr2008&style=flat-square&color=38bdf8&label=CELESTIAL+VISITORS" alt="Profile Views"/>
   &nbsp;
   <img src="https://img.shields.io/badge/Focus-AI_%26_Robotics-818cf8?style=flat-square&logo=circuitverse&logoColor=white" alt="Focus"/>
   &nbsp;
@@ -48,7 +48,7 @@
 
 ## 🌌 The Shorekeeper Directive
 
-<img align="right" width="310" src="https://raw.githubusercontent.com/brovk2008/brovk2008/main/assets/shorekeeper-pose1.png" alt="Shorekeeper" style="margin-left: 24px; margin-bottom: 24px; max-width: 40%;" />
+<img align="right" width="310" src="https://raw.githubusercontent.com/vaibhavkr2008/vaibhavkr2008/main/assets/shorekeeper-pose1.png" alt="Shorekeeper" style="margin-left: 24px; margin-bottom: 24px; max-width: 40%;" />
 
 I bridge the chasm between **pure software reasoning** and **physical robotics actuation**.
 
@@ -71,7 +71,7 @@ As founder of **MECH**, every software utility, companion runtime, and hardware 
 </p>
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/brovk2008/brovk2008/main/assets/constellation-journey.svg" width="100%" alt="The Developer Constellation Journey"/>
+  <img src="https://raw.githubusercontent.com/vaibhavkr2008/vaibhavkr2008/main/assets/constellation-journey.svg" width="100%" alt="The Developer Constellation Journey"/>
 </div>
 
 <br/>
@@ -99,7 +99,7 @@ As founder of **MECH**, every software utility, companion runtime, and hardware 
 
 ## 💠 Technology Constellation
 
-<img align="left" width="280" src="https://raw.githubusercontent.com/brovk2008/brovk2008/main/assets/shorekeeper-pose2.png" alt="Shorekeeper Celestial" style="margin-right: 28px; margin-bottom: 28px; max-width: 38%;" />
+<img align="left" width="280" src="https://raw.githubusercontent.com/vaibhavkr2008/vaibhavkr2008/main/assets/shorekeeper-pose2.png" alt="Shorekeeper Celestial" style="margin-right: 28px; margin-bottom: 28px; max-width: 38%;" />
 
 ### 💻 Core &amp; Systems Languages
 <p>
@@ -190,7 +190,7 @@ As founder of **MECH**, every software utility, companion runtime, and hardware 
 ## 🏛️ MECH Ecosystem
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/brovk2008/brovk2008/main/assets/mech-logo.png" width="110" alt="MECH Logo"/>
+  <img src="https://raw.githubusercontent.com/vaibhavkr2008/vaibhavkr2008/main/assets/mech-logo.png" width="110" alt="MECH Logo"/>
 </p>
 
 <p align="center">
@@ -227,7 +227,7 @@ As founder of **MECH**, every software utility, companion runtime, and hardware 
 ## 🚀 Flagship Projects
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/brovk2008/brovk2008/main/assets/shorekeeper-wide.png" width="100%" alt="Shorekeeper Banner"/>
+  <img src="https://raw.githubusercontent.com/vaibhavkr2008/vaibhavkr2008/main/assets/shorekeeper-wide.png" width="100%" alt="Shorekeeper Banner"/>
 </div>
 
 <br/>
@@ -236,7 +236,7 @@ As founder of **MECH**, every software utility, companion runtime, and hardware 
 > Full-stack crime pattern analysis and geospatial intelligence suite engineered for the **Karnataka State Police** during the H2S Datathon.
 - Features spatial clustering, police jurisdiction boundary mapping, interactive crime heatmaps, and an integrated AI analysis assistant.
 - **Tech Stack:** FastAPI · React · PostGIS · PostgreSQL · Docker · KML / Shapefiles  
-- [→ Explore Sentinel Repository](https://github.com/brovk2008/Project-sentinal)
+- [→ Explore Sentinel Repository](https://github.com/vaibhavkr2008/Project-sentinal)
 
 <br/>
 
@@ -244,7 +244,7 @@ As founder of **MECH**, every software utility, companion runtime, and hardware 
 > Conversational agent fine-tuned on a custom curated corpus of over **1,000,000 conversation pairs**.
 - Engineered specifically for local edge inference without cloud telemetry, persistent conversational memory, and future integration into physical robotic bodies.
 - **Tech Stack:** PyTorch · PEFT / LoRA · Ollama · Transformers · SFTTrainer · Local Quantization  
-- [→ Explore MECH Core R&amp;D](https://github.com/brovk2008)
+- [→ Explore MECH Core R&amp;D](https://github.com/vaibhavkr2008)
 
 <br/>
 
@@ -252,7 +252,7 @@ As founder of **MECH**, every software utility, companion runtime, and hardware 
 > Model Context Protocol server connecting AI assistants directly into **KiCad EDA**.
 - Implements dynamic Protocol Buffer (protobuf) descriptors, dynamic tool injection, and schema reflection, allowing LLM agents to audit circuits and route boards autonomously.
 - **Tech Stack:** Python · KiCad · Model Context Protocol · Protobuf · AI Tooling  
-- [→ Explore Hardware &amp; AI Stack](https://github.com/brovk2008)
+- [→ Explore Hardware &amp; AI Stack](https://github.com/vaibhavkr2008)
 
 <br/>
 
@@ -260,7 +260,7 @@ As founder of **MECH**, every software utility, companion runtime, and hardware 
 > Official Python package published to the **Python Package Index (PyPI)** providing developer productivity utilities, batch processing, and pipeline automation.
 - Designed for modular integration into data preprocessing workflows.
 - **Tech Stack:** Python · PyPI · Packaging · CLI · Automation  
-- [→ View DABOOK on PyPI](https://pypi.org/user/brovk2008/)
+- [→ View DABOOK on PyPI](https://pypi.org/user/vaibhavkr2008/)
 
 <br/>
 
@@ -290,22 +290,22 @@ As founder of **MECH**, every software utility, companion runtime, and hardware 
 <div align="center">
 
   <!-- Stats & Streak Side by Side -->
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=brovk2008&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&title_color=38bdf8&text_color=e0f2fe&icon_color=c084fc&bg_color=091024" alt="GitHub Stats"/>
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=vaibhavkr2008&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&title_color=38bdf8&text_color=e0f2fe&icon_color=c084fc&bg_color=091024" alt="GitHub Stats"/>
   &nbsp;
-  <img height="180" src="https://streak-stats.demolab.com/?user=brovk2008&theme=tokyonight&hide_border=true&stroke=38bdf8&ring=c084fc&fire=38bdf8&currStreakLabel=38bdf8&background=091024" alt="GitHub Streak"/>
+  <img height="180" src="https://streak-stats.demolab.com/?user=vaibhavkr2008&theme=tokyonight&hide_border=true&stroke=38bdf8&ring=c084fc&fire=38bdf8&currStreakLabel=38bdf8&background=091024" alt="GitHub Streak"/>
 
   <br/><br/>
 
   <!-- Top Languages by Commit & Usage -->
-  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=brovk2008&theme=github_dark" alt="Top Languages by Commit"/>
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=vaibhavkr2008&theme=github_dark" alt="Top Languages by Commit"/>
   &nbsp;
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=brovk2008&theme=tokyonight&hide_border=true&layout=compact&langs_count=8&title_color=38bdf8&text_color=e0f2fe&bg_color=091024" alt="Top Languages"/>
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vaibhavkr2008&theme=tokyonight&hide_border=true&layout=compact&langs_count=8&title_color=38bdf8&text_color=e0f2fe&bg_color=091024" alt="Top Languages"/>
 
   <br/><br/>
 
   <!-- Real GitHub Calendar Shorekeeper Butterfly & Crystal Contribution Grid -->
   <img
-    src="https://raw.githubusercontent.com/brovk2008/brovk2008/main/assets/contribution-crystals.svg"
+    src="https://raw.githubusercontent.com/vaibhavkr2008/vaibhavkr2008/main/assets/contribution-crystals.svg"
     alt="Shorekeeper Butterfly &amp; Crystal Contribution Grid"
     width="100%"
   />
@@ -328,7 +328,7 @@ Open to ambitious builders who operate with conviction and technical rigor.
 <br/>
 
 <p align="center">
-  <a href="https://github.com/brovk2008/brovk2008/issues/new">
+  <a href="https://github.com/vaibhavkr2008/vaibhavkr2008/issues/new">
     <img src="https://img.shields.io/badge/Connect-Initiate_Transmission-0b132b?style=for-the-badge&logo=github&logoColor=38bdf8&labelColor=060913" alt="Initiate Transmission"/>
   </a>
 </p>
@@ -336,17 +336,17 @@ Open to ambitious builders who operate with conviction and technical rigor.
 ---
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/brovk2008/brovk2008/main/assets/shorekeeper-chibi.gif" width="140" alt="Shorekeeper Chibi"/><br/>
+  <img src="https://raw.githubusercontent.com/vaibhavkr2008/vaibhavkr2008/main/assets/shorekeeper-chibi.gif" width="140" alt="Shorekeeper Chibi"/><br/>
   <sub><em>“Like butterflies navigating the cosmos, code leaves an enduring constellation.”</em></sub>
   <br/><br/>
   <sub>
-    <a href="https://github.com/brovk2008">GitHub</a>
+    <a href="https://github.com/vaibhavkr2008">GitHub</a>
     &nbsp;·&nbsp;
     <a href="https://www.linkedin.com/in/vaibhav-kumar-347506251/">LinkedIn</a>
     &nbsp;·&nbsp;
     <a href="https://x.com/vaibhav6312">X (Twitter)</a>
     &nbsp;·&nbsp;
-    <a href="https://pypi.org/user/brovk2008/">PyPI</a>
+    <a href="https://pypi.org/user/vaibhavkr2008/">PyPI</a>
   </sub>
   <br/><br/>
   <sub>Crafted in Shorekeeper Starlight · © 2026 Vaibhav Kumar &amp; MECH</sub>
