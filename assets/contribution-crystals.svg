@@ -467,7 +467,7 @@
     <circle cx="-22" cy="1" r="0.7" fill="#ffffff"/>
   </g>
   <g>
-    <text x="55" y="198" class="mono legend-text">🦋 SHOREKEEPER BUTTERFLY · 2026 REAL-TIME ARCHIVES</text>
+    <text x="55" y="198" class="mono legend-text">🦋 Butterfly BUTTERFLY · 2026 REAL-TIME ARCHIVES</text>
     <text x="735" y="198" class="mono axis-label">Less</text>
     <polygon points="765,192 769,196 765,200 761,196" fill="#0b1324" stroke="#16233b" stroke-width="0.8"/>
     <polygon points="779,191.5 783.5,196 779,200.5 774.5,196" fill="url(#crystalL1)" stroke="#38bdf8" stroke-width="0.9"/>

@@ -325,7 +325,7 @@ def generate_svg():
     svg.append('  <!-- Bottom status caption inside SVG -->')
     svg.append('  <g transform="translate(500, 538)" text-anchor="middle">')
     svg.append('    <text class="mono" font-size="9px" fill="#64748b" letter-spacing="1.5px">')
-    svg.append('      <tspan fill="#38bdf8">🦋 The Shorekeeper Butterfly</tspan> traces the continuous evolution of code, silicon &amp; embodied intelligence')
+    svg.append('      <tspan fill="#38bdf8">🦋 The Butterfly Butterfly</tspan> traces the continuous evolution of code, silicon &amp; embodied intelligence')
     svg.append('    </text>')
     svg.append('  </g>')
 

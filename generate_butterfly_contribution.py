@@ -43,7 +43,7 @@ def fetch_real_contributions(username="vaibhavkr2008", year=None):
             data=payload,
             headers={
                 "Authorization": f"Bearer {token}",
-                "User-Agent": "Antigravity-Shorekeeper-Agent",
+                "User-Agent": "Antigravity-Butterfly-Agent",
                 "Content-Type": "application/json"
             }
         )
@@ -383,7 +383,7 @@ def generate_butterfly_grid():
     leg_x = svg_width - 195
     leg_y = 196
     svg.append('  <g>')
-    svg.append(f'    <text x="55" y="198" class="mono legend-text">🦋 SHOREKEEPER BUTTERFLY · {current_year} REAL-TIME ARCHIVES</text>')
+    svg.append(f'    <text x="55" y="198" class="mono legend-text">🦋 Butterfly BUTTERFLY · {current_year} REAL-TIME ARCHIVES</text>')
     svg.append(f'    <text x="{leg_x - 30}" y="198" class="mono axis-label">Less</text>')
     svg.append(f'    <polygon points="{leg_x},{leg_y-4} {leg_x+4},{leg_y} {leg_x},{leg_y+4} {leg_x-4},{leg_y}" fill="#0b1324" stroke="#16233b" stroke-width="0.8"/>')
     svg.append(f'    <polygon points="{leg_x+14},{leg_y-4.5} {leg_x+18.5},{leg_y} {leg_x+14},{leg_y+4.5} {leg_x+9.5},{leg_y}" fill="url(#crystalL1)" stroke="#38bdf8" stroke-width="0.9"/>')

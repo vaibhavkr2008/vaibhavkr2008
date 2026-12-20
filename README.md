@@ -1,6 +1,6 @@
 <div align="center">
   <a href="https://github.com/vaibhavkr2008">
-    <img src="https://raw.githubusercontent.com/vaibhavkr2008/vaibhavkr2008/main/assets/shorekeeper-banner.png" width="100%" alt="Shorekeeper Banner · Vaibhav Kumar"/>
+    <img src="https://raw.githubusercontent.com/vaibhavkr2008/vaibhavkr2008/main/assets/Butterfly-banner.png" width="100%" alt="Butterfly Banner · Vaibhav Kumar"/>
   </a>
 </div>
 
@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=17&duration=3000&pause=800&color=38BDF8&center=true&vCenter=true&width=780&lines=The+Shorekeeper+Trajectory+%E2%80%94+Constellations+of+Code;AI+%26+Robotics+Architect;Founder+%40+MECH+%E2%80%94+Software+Reasoning+%E2%86%92+Physical+Actuation;Building+Mio+%E2%80%94+Embodied+Local+Companion;KiCad+MCP+Server+%7C+PCB+Hacker+%7C+Hardware+Builder;46+Hackathons+Participated+%C2%B7+14+Wins;Mapping+the+Trajectory+from+Genesis+to+Autonomous+Systems" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=17&duration=3000&pause=800&color=38BDF8&center=true&vCenter=true&width=780&lines=The+Butterfly+Trajectory+%E2%80%94+Constellations+of+Code;AI+%26+Robotics+Architect;Founder+%40+MECH+%E2%80%94+Software+Reasoning+%E2%86%92+Physical+Actuation;Building+Mio+%E2%80%94+Embodied+Local+Companion;KiCad+MCP+Server+%7C+PCB+Hacker+%7C+Hardware+Builder;46+Hackathons+Participated+%C2%B7+14+Wins;Mapping+the+Trajectory+from+Genesis+to+Autonomous+Systems" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -46,9 +46,9 @@
 
 ---
 
-## 🌌 The Shorekeeper Directive
+## 🌌 The Butterfly Directive
 
-<img align="right" width="310" src="https://raw.githubusercontent.com/vaibhavkr2008/vaibhavkr2008/main/assets/shorekeeper-pose1.png" alt="Shorekeeper" style="margin-left: 24px; margin-bottom: 24px; max-width: 40%;" />
+<img align="right" width="310" src="https://raw.githubusercontent.com/vaibhavkr2008/vaibhavkr2008/main/assets/Butterfly-pose1.png" alt="Butterfly" style="margin-left: 24px; margin-bottom: 24px; max-width: 40%;" />
 
 I bridge the chasm between **pure software reasoning** and **physical robotics actuation**.
 
@@ -67,7 +67,7 @@ As founder of **MECH**, every software utility, companion runtime, and hardware 
 ## 🦋 The Developer Constellation
 
 <p align="center">
-  <em>An animated trajectory from zero knowledge to autonomous systems — narrated by the Shorekeeper butterfly.</em>
+  <em>An animated trajectory from zero knowledge to autonomous systems — narrated by the Butterfly butterfly.</em>
 </p>
 
 <div align="center">
@@ -99,7 +99,7 @@ As founder of **MECH**, every software utility, companion runtime, and hardware 
 
 ## 💠 Technology Constellation
 
-<img align="left" width="280" src="https://raw.githubusercontent.com/vaibhavkr2008/vaibhavkr2008/main/assets/shorekeeper-pose2.png" alt="Shorekeeper Celestial" style="margin-right: 28px; margin-bottom: 28px; max-width: 38%;" />
+<img align="left" width="280" src="https://raw.githubusercontent.com/vaibhavkr2008/vaibhavkr2008/main/assets/Butterfly-pose2.png" alt="Butterfly Celestial" style="margin-right: 28px; margin-bottom: 28px; max-width: 38%;" />
 
 ### 💻 Core &amp; Systems Languages
 <p>
@@ -227,7 +227,7 @@ As founder of **MECH**, every software utility, companion runtime, and hardware 
 ## 🚀 Flagship Projects
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/vaibhavkr2008/vaibhavkr2008/main/assets/shorekeeper-wide.png" width="100%" alt="Shorekeeper Banner"/>
+  <img src="https://raw.githubusercontent.com/vaibhavkr2008/vaibhavkr2008/main/assets/Butterfly-wide.png" width="100%" alt="Butterfly Banner"/>
 </div>
 
 <br/>
@@ -303,10 +303,10 @@ As founder of **MECH**, every software utility, companion runtime, and hardware 
 
   <br/><br/>
 
-  <!-- Real GitHub Calendar Shorekeeper Butterfly & Crystal Contribution Grid -->
+  <!-- Real GitHub Calendar Butterfly Butterfly & Crystal Contribution Grid -->
   <img
     src="https://raw.githubusercontent.com/vaibhavkr2008/vaibhavkr2008/main/assets/contribution-crystals.svg"
-    alt="Shorekeeper Butterfly &amp; Crystal Contribution Grid"
+    alt="Butterfly Butterfly &amp; Crystal Contribution Grid"
     width="100%"
   />
 
@@ -336,7 +336,7 @@ Open to ambitious builders who operate with conviction and technical rigor.
 ---
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/vaibhavkr2008/vaibhavkr2008/main/assets/shorekeeper-chibi.gif" width="140" alt="Shorekeeper Chibi"/><br/>
+  <img src="https://raw.githubusercontent.com/vaibhavkr2008/vaibhavkr2008/main/assets/Butterfly-chibi.gif" width="140" alt="Butterfly Chibi"/><br/>
   <sub><em>“Like butterflies navigating the cosmos, code leaves an enduring constellation.”</em></sub>
   <br/><br/>
   <sub>
@@ -349,7 +349,7 @@ Open to ambitious builders who operate with conviction and technical rigor.
     <a href="https://pypi.org/user/vaibhavkr2008/">PyPI</a>
   </sub>
   <br/><br/>
-  <sub>Crafted in Shorekeeper Starlight · © 2026 Vaibhav Kumar &amp; MECH</sub>
+  <sub>Crafted in Butterfly Starlight · © 2026 Vaibhav Kumar &amp; MECH</sub>
 </div>
 
 <br/>
