@@ -68,8 +68,8 @@
   <rect width="958" height="228" x="1" y="1" rx="11" fill="none" stroke="#1e293b" stroke-width="1.2"/>
   <rect width="952" height="222" x="4" y="4" rx="9" fill="none" stroke="#38bdf8" stroke-width="0.6" stroke-opacity="0.25" stroke-dasharray="8,6"/>
   <g transform="translate(55, 27)">
-    <text y="0" class="mono grid-title" filter="url(#softGlow)">✦ 2026 CELESTIAL CONTRIBUTION ARCHIVES · 18 CONTRIBUTIONS ✦</text>
-    <text y="14" class="mono grid-sub">7 active starlight days in 2026 · Live calendar synchronization every 10 hours</text>
+    <text y="0" class="mono grid-title" filter="url(#softGlow)">✦ 2026 CELESTIAL CONTRIBUTION ARCHIVES · 19 CONTRIBUTIONS ✦</text>
+    <text y="14" class="mono grid-sub">8 active starlight days in 2026 · Live calendar synchronization every 10 hours</text>
   </g>
   <text x="89.0" y="56" class="mono month-label" text-anchor="middle">Jan</text>
   <text x="153.4" y="56" class="mono month-label" text-anchor="middle">Feb</text>
@@ -447,11 +447,11 @@
   <polygon points="858.6,129.8 862.8,134.0 858.6,138.2 854.4,134.0" fill="#0b1324" stroke="#16233b" stroke-width="0.8"/>
   <polygon points="858.6,143.4 862.8,147.6 858.6,151.8 854.4,147.6" fill="#0b1324" stroke="#16233b" stroke-width="0.8"/>
   <polygon points="872.2,61.2 877.0,66.0 872.2,70.8 867.4,66.0" fill="url(#crystalL1)" stroke="#38bdf8" stroke-width="0.9"/>
-  <polygon points="872.2,75.4 876.4,79.6 872.2,83.8 868.0,79.6" fill="#0b1324" stroke="#16233b" stroke-width="0.8"/>
+  <polygon points="872.2,74.8 877.0,79.6 872.2,84.4 867.4,79.6" fill="url(#crystalL1)" stroke="#38bdf8" stroke-width="0.9"/>
   <polygon points="872.2,89.0 876.4,93.2 872.2,97.4 868.0,93.2" fill="#0b1324" stroke="#16233b" stroke-width="0.8"/>
   <polygon points="872.2,102.6 876.4,106.8 872.2,111.0 868.0,106.8" fill="#0b1324" stroke="#16233b" stroke-width="0.8"/>
   <polygon points="872.2,116.2 876.4,120.4 872.2,124.6 868.0,120.4" fill="#0b1324" stroke="#16233b" stroke-width="0.8"/>
-  <path id="butterflyTrack" d="M 397.8,121.8 C 402.8,118.8 409.8,106.8 417.8,106.8 C 752.0,135.6 759.0,147.6 767.0,147.6 C 843.6,78.0 850.6,66.0 858.6,66.0 C 843.6,67.6 850.6,79.6 858.6,79.6 C 843.6,105.2 850.6,93.2 858.6,93.2 C 843.6,94.8 850.6,106.8 858.6,106.8 C 857.2,78.0 864.2,66.0 872.2,66.0 C 920.0,180 940.0,210 990.0,210" fill="none" stroke="none"/>
+  <path id="butterflyTrack" d="M 397.8,121.8 C 402.8,118.8 409.8,106.8 417.8,106.8 C 752.0,135.6 759.0,147.6 767.0,147.6 C 843.6,78.0 850.6,66.0 858.6,66.0 C 843.6,67.6 850.6,79.6 858.6,79.6 C 843.6,105.2 850.6,93.2 858.6,93.2 C 843.6,94.8 850.6,106.8 858.6,106.8 C 857.2,78.0 864.2,66.0 872.2,66.0 C 857.2,67.6 864.2,79.6 872.2,79.6 C 920.0,180 940.0,210 990.0,210" fill="none" stroke="none"/>
   <g>
     <animateMotion dur="20s" repeatCount="indefinite" rotate="auto">
       <mpath href="#butterflyTrack"/>
